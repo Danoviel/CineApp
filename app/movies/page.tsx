@@ -1,7 +1,7 @@
 import axios from 'axios'
 import MoviesGallery, { type MovieSummary } from './MoviesGallery'
 
-const OMDB_API_KEY = 'f1def80d'
+const OMDB_API_KEY = process.env.NEXT_PUBLIC_OMDB_API_KEY
 
 const POPULAR_IDS = [
   'tt1375666', // Inception
